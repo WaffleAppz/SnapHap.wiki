@@ -1,3 +1,3 @@
-Welcome to the SnapHap wiki!
+`How To Put Into Glitch `
 
 
